@@ -15,18 +15,19 @@
 
 cc_binary {
     name: "android.hardware.sensors@2.1-service.multihal_x3",
-    stem: "android.hardware.sensors@2.1-service.multihal",
     defaults: [
         "hidl_defaults",
     ],
     vendor: true,
     relative_install_path: "hw",
+    // Do not install the platform multihal next to the device one.
+    overrides: ["android.hardware.sensors@2.1-service.multihal"],
     srcs: [
         "HalProxy.cpp",
         "HalProxyCallback.cpp",
         "service.cpp",
     ],
-    init_rc: ["android.hardware.sensors@2.1-service-multihal.rc"],
+    init_rc: ["android.hardware.sensors@2.1-service-multihal_x3.rc"],
     vintf_fragments: ["android.hardware.sensors@2.1-multihal.xml"],
     header_libs: [
         "android.hardware.sensors@2.X-multihal.header",

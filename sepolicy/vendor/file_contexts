@@ -49,6 +49,9 @@
 # RTC
 /sys/class/rtc/rtc0/hctosys                                                                             u:object_r:sysfs_rtc:s0
 
+# Sensors
+/vendor/bin/hw/android\.hardware\.sensors@2\.1-service\.multihal_x3                                      u:object_r:hal_sensors_default_exec:s0
+
 # sde
 /sys/devices/platform/soc/ae00000.qcom,mdss_mdp/drm/card0/sde-crtc-0/measured_fps                       u:object_r:sysfs_fps:s0
 
