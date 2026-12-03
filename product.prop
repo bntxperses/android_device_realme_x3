@@ -41,3 +41,6 @@ sys.fflag.override.settings_enable_monitor_phantom_procs=false
 persist.vendor.radio.data_con_rprt=1
 persist.vendor.radio.process_sups_ind=1
 persist.vendor.radio.add_power_save=1
+
+# Maintainer
+ro.lunaris.maintainer=Perses
