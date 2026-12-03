@@ -42,11 +42,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.wifi.rtt.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.rtt.xml \
     frameworks/native/data/etc/handheld_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/handheld_core_hardware.xml
 
-# ANT+
-PRODUCT_PACKAGES += \
-    AntHalService-Soong \
-    com.dsi.ant@1.0.vendor
-
 # Audio
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth_audio@2.0.vendor \
@@ -54,7 +49,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.service \
     android.hardware.audio@6.0-impl:32 \
     android.hardware.audio.effect@6.0-impl:32 \
-    android.hardware.bluetooth.a2dp@1.0.vendor \
     sound_trigger.primary.msmnile \
     audio.bluetooth.default \
     audio.r_submix.default \
@@ -163,13 +157,12 @@ PRODUCT_PACKAGES += \
     vendor.display.config@2.0.vendor
 
 PRODUCT_PACKAGES += \
-    gralloc.msmnile \
-    hwcomposer.msmnile \
+    gralloc.qcom \
+    hwcomposer.qcom \
     libdisplayconfig.qti \
     libqdMetaData \
     libqdMetaData.system \
-    libvulkan \
-    memtrack.msmnile
+    libvulkan
 
 # Fastbootd
 PRODUCT_PACKAGES += \
@@ -310,11 +303,8 @@ PRODUCT_PACKAGES += \
     libc2dcolorconvert \
     libcodec2_hidl@1.0.vendor \
     libcodec2_vndk.vendor \
-    libmm-omxcore \
     libprocessgroup.vendor:32 \
     libminijail \
-    libOmxAacEnc \
-    libOmxAmrEnc \
     libOmxCore \
     libOmxVdec \
     libOmxVenc \
@@ -325,9 +315,6 @@ PRODUCT_PACKAGES += \
     libstagefright_softomx_plugin.vendor \
     libstagefright_softomx.vendor \
     libvorbisidec.vendor \
-    libOmxEvrcEnc \
-    libOmxG711Enc \
-    libOmxQcelp13Enc \
     libstagefrighthw \
     libstagefright_omx \
     libstagefright_foundation
@@ -422,7 +409,6 @@ PRODUCT_COPY_FILES += \
 # Keymaster
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0.vendor \
-    android.hardware.keymaster@4.0-impl:64 \
     android.hardware.keymaster@4.0-service
 
 # Ril
